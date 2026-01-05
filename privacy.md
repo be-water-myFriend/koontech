@@ -2,9 +2,10 @@
 
 **Effective Date / 生效日期：** 2026-01-05  
 **App Name / 应用名称：** KN Console  
-**Company / 公司：** AJH  
-**Contact Email / 联系邮箱：** constance.chan@v-t.tech  
-**Address / 地址：** Albatroshof 33, Schoonhoven, 2872BG, Netherlands
+**Company / 公司：** HONGKONG KOON TECHNOLOGY LIMITED  
+**Contact Email / 联系邮箱：** marketing@koontech.com  
+**Phone / 电话：** +86-0755-27448753  
+**Address / 地址：** 1001 Block 1 Building3 Yifang Business Center Baoan Shenzhen China
 
 ---
 
@@ -128,6 +129,6 @@ Data exchange primarily occurs between the app and **your organization’s inter
 
 ## 12. Contact Us / 联系我们
 
-**EN:** If you have any questions about this Privacy Policy, please contact: **constance.chan@v-t.tech**
+**EN:** If you have any questions about this Privacy Policy, please contact: **marketing@koontech.com** or call **+86-0755-27448753**.
 
-**CN:** 如对本隐私政策有任何疑问，请联系：**constance.chan@v-t.tech**
+**CN:** 如对本隐私政策有任何疑问，请联系：**marketing@koontech.com**，电话：**+86-0755-27448753**。
